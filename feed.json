@@ -10,6 +10,22 @@
     },
     "items": [
         {
+            "id": "https://saprowitte.github.io/saprowitte/regarding-the-last-stall/",
+            "url": "https://saprowitte.github.io/saprowitte/regarding-the-last-stall/",
+            "title": "Regarding: The Last Stall",
+            "summary": "I hope the ending didn't make you angry 😁. I wanted to&hellip;",
+            "content_html": "<p>I hope the ending didn't make you angry 😁. I wanted to make a cliffhanger because I find open endings to be better than if I had just wrote the whole thing. </p>\n<p>And yes, I headcanon Duke to be religious, specifically a Protestant Christian. I'll elborate further on my interpretations some other time.</p>\n<p>This won't be the last of my Heathers fics, so stay tuned.</p>",
+            "author": {
+                "name": "saprowitte"
+            },
+            "tags": [
+                   "McDuke",
+                   "Heathers the Musical"
+            ],
+            "date_published": "2026-12-29T21:41:01+08:00",
+            "date_modified": "2026-12-29T21:41:01+08:00"
+        },
+        {
             "id": "https://saprowitte.github.io/saprowitte/hi-and-welcome/",
             "url": "https://saprowitte.github.io/saprowitte/hi-and-welcome/",
             "title": "My Thoughts on the Heathers the Musical Proshot",
@@ -19,9 +35,10 @@
                 "name": "saprowitte"
             },
             "tags": [
+                   "Heathers the Musical"
             ],
             "date_published": "2026-12-26T16:42:55+08:00",
-            "date_modified": "2026-12-27T21:48:21+08:00"
+            "date_modified": "2026-12-29T21:41:12+08:00"
         }
     ]
 }
