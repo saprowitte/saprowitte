@@ -3,12 +3,36 @@
     <title>saprowitte</title>
     <link href="https://saprowitte.github.io/saprowitte/feed.xml" rel="self" />
     <link href="https://saprowitte.github.io/saprowitte" />
-    <updated>2026-12-30T17:14:57+08:00</updated>
+    <updated>2027-01-01T14:21:08+08:00</updated>
     <author>
         <name>saprowitte</name>
     </author>
     <id>https://saprowitte.github.io/saprowitte</id>
 
+    <entry>
+        <title>Material You AO3 Theme</title>
+        <author>
+            <name>saprowitte</name>
+        </author>
+        <link href="https://saprowitte.github.io/saprowitte/material-you-ao3-theme/"/>
+        <id>https://saprowitte.github.io/saprowitte/material-you-ao3-theme/</id>
+            <category term="General"/>
+            <category term="AO3 Skins"/>
+            <category term="AO3"/>
+
+        <updated>2027-01-01T13:53:28+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Hi! If you like the Material You theme and dark mode, you&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Hi! If you like the Material You theme and dark mode, you might be interested in trying out this skin I made. I used the AO3 skins dot org website to get me started with the base, and I did a few tweaks here and there so that it'll look more like the Material You theme. You can copy the code and make edits of your own.</p>
+<p><a href="https://archiveofourown.org/skins/21330936" target="_blank" rel="noopener noreferrer">Link</a></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>A Potential Fanfic Idea That I&#x27;m Kinda Deciding Against </title>
         <author>

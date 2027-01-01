@@ -10,6 +10,23 @@
     },
     "items": [
         {
+            "id": "https://saprowitte.github.io/saprowitte/material-you-ao3-theme/",
+            "url": "https://saprowitte.github.io/saprowitte/material-you-ao3-theme/",
+            "title": "Material You AO3 Theme",
+            "summary": "Hi! If you like the Material You theme and dark mode, you&hellip;",
+            "content_html": "<p>Hi! If you like the Material You theme and dark mode, you might be interested in trying out this skin I made. I used the AO3 skins dot org website to get me started with the base, and I did a few tweaks here and there so that it'll look more like the Material You theme. You can copy the code and make edits of your own.</p>\n<p><a href=\"https://archiveofourown.org/skins/21330936\" target=\"_blank\" rel=\"noopener noreferrer\">Link</a></p>",
+            "author": {
+                "name": "saprowitte"
+            },
+            "tags": [
+                   "General",
+                   "AO3 Skins",
+                   "AO3"
+            ],
+            "date_published": "2027-01-01T13:53:28+08:00",
+            "date_modified": "2027-01-01T14:21:08+08:00"
+        },
+        {
             "id": "https://saprowitte.github.io/saprowitte/a-potential-fanfic-idea-that-im-kinda-deciding-against/",
             "url": "https://saprowitte.github.io/saprowitte/a-potential-fanfic-idea-that-im-kinda-deciding-against/",
             "title": "A Potential Fanfic Idea That I&#x27;m Kinda Deciding Against ",
